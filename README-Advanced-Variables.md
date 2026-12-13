@@ -175,7 +175,8 @@ when I receive [load]
 Для TurboWarp вам нужно:
 1. **Зайти внутрь** проекта
 2. Нажать **Extensions** позже **Custom Extension** и выбрать **Текст**, затем **скопируйте код** и **вставьте туда**, или нажмите **Файл**, **скачайте код** и **выберите его как файл**.
-Для Gandi IDE вам нужно:
+
+А для Gandi IDE вам нужно:
 1. **Зайти внутрь** проекта и **зарегистрироваться**
 2. После нажать **Extensions**, а потом на **Custom Extension** и ввести туда URL:
    **https://mishutka160815-cmd.github.io/AdvancedVariablesScratchExtension/advanced-variables-ru.js** для русских
